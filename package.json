@@ -1,0 +1,33 @@
+{
+  "name": "law-firm-review-page-schema",
+  "version": "0.1.0",
+  "description": "Public-safe Review and AggregateRating JSON-LD builder for law firm review pages.",
+  "type": "module",
+  "main": "src/review-schema.mjs",
+  "bin": {
+    "law-firm-review-schema": "./src/cli.mjs"
+  },
+  "scripts": {
+    "schema:sample": "node src/cli.mjs examples/sample-reviews.json",
+    "test": "node test/review-schema.test.mjs"
+  },
+  "keywords": [
+    "review-schema",
+    "aggregaterating",
+    "json-ld",
+    "law-firm",
+    "legaltech",
+    "seo",
+    "schema-org"
+  ],
+  "homepage": "https://conduit.law/reviews",
+  "author": "Conduit Law",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/premie/law-firm-review-page-schema.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

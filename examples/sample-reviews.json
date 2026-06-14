@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Example Injury Law Firm",
+    "url": "https://example.test/reviews",
+    "id": "https://example.test/#organization",
+    "sameAs": "https://example.test/"
+  },
+  "rating": 5.0,
+  "user_ratings_total": 95,
+  "reviews": [
+    {
+      "author_name": "Sample Reviewer A",
+      "rating": 5,
+      "text": "The team communicated clearly, explained each step, and helped me stay organized.",
+      "time": 1735689600,
+      "source": "Google Maps",
+      "review_url": "https://example.test/review/a"
+    },
+    {
+      "author_name": "Sample Reviewer B",
+      "rating": 5,
+      "text": "Professional, responsive, and easy to work with from intake through resolution.",
+      "time": 1738368000,
+      "source": "Google Maps",
+      "review_url": "https://example.test/review/b"
+    },
+    {
+      "author_name": "Sample Reviewer C",
+      "rating": 4,
+      "text": "Helpful team and a clear process.",
+      "time": 1740787200,
+      "source": "Google Maps",
+      "review_url": "https://example.test/review/c"
+    }
+  ]
+}

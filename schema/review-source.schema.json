@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/premie/law-firm-review-page-schema/schema/review-source.schema.json",
+  "title": "Law Firm Review Source Data",
+  "type": "object",
+  "required": ["business", "reviews"],
+  "properties": {
+    "business": {
+      "type": "object",
+      "required": ["name", "url"],
+      "properties": {
+        "name": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "id": { "type": "string" },
+        "sameAs": { "type": "string", "format": "uri" }
+      }
+    },
+    "rating": { "type": "number", "minimum": 1, "maximum": 5 },
+    "user_ratings_total": { "type": "integer", "minimum": 0 },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["author_name", "rating", "text", "time"],
+        "properties": {
+          "author_name": { "type": "string" },
+          "rating": { "type": "number", "minimum": 1, "maximum": 5 },
+          "text": { "type": "string" },
+          "time": { "type": "integer" },
+          "source": { "type": "string" },
+          "review_url": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  }
+}
